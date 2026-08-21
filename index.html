@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+
+<title>Truline Concrete Co. | Concrete Driveway Replacement in the Tampa Bay Area</title>
+<meta name="description" content="Truline Concrete Co. is a Tampa Bay Area concrete contractor specializing in driveway replacement — demolition and new pours, extensions, patios, walkways and slabs. Properly sloped to drain, built to resist cracking. 5★ rated. Free estimates — call (727) 555-0134.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Truline Concrete Co.">
+<meta property="og:title" content="Truline Concrete Co. | Concrete Driveway Replacement, Tampa Bay Area">
+<meta property="og:description" content="The Tampa Bay Area's driveway replacement specialists — demo the old, pour the new. Driveways, extensions, patios, walkways &amp; slabs, sloped to drain and built to resist cracking. 5★ rated.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://wilsonramstead.github.io/template-concrete-1/">
+<meta property="og:image" content="https://wilsonramstead.github.io/template-concrete-1/assets/og-preview.jpg">
+<meta property="og:image:alt" content="A modern home with a wide, freshly finished concrete driveway">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Truline Concrete Co. | Tampa Bay Area">
+<meta name="twitter:description" content="Driveway replacement specialists in the Tampa Bay Area — demo, pour, finish &amp; clean up. 5★ rated.">
+<meta name="twitter:image" content="https://wilsonramstead.github.io/template-concrete-1/assets/og-preview.jpg">
+
+<meta name="theme-color" content="#24262b">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frijole&family=Noto+Serif+Sinhala:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2324262b'/%3E%3Ctext x='50' y='71' font-size='52' font-family='Arial Black,Arial,sans-serif' font-weight='800' text-anchor='middle' fill='%23f5691f'%3ET%3C/text%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "Truline Concrete Co.",
+  "description": "Tampa Bay Area concrete contractor specializing in driveway replacement — demolition of failing slabs and new concrete driveways poured to grade, sloped for drainage and installed to resist cracking. Also driveway extensions, patios, walkways, slabs, widening and resurfacing.",
+  "image": "https://wilsonramstead.github.io/template-concrete-1/assets/og-preview.jpg",
+  "url": "https://wilsonramstead.github.io/template-concrete-1/",
+  "telephone": "+17275550134",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Tampa Bay Area",
+    "addressRegion": "FL",
+    "addressCountry": "US"
+  },
+  "areaServed": ["Tampa Bay Area, FL"],
+  "priceRange": "$$",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:00",
+    "closes": "17:00"
+  }]
+}
+</script>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { overflow-x: clip; }
+  :root {
+    --paper:      #f5f5f2;
+    --cement:     #e9e8e4;
+    --cement-2:   #dbd9d3;
+    --steel:      #58626d;
+    --steel-2:    #6b7580;
+    --steel-deep: #3b434c;
+    --charcoal:   #24262b;
+    --charcoal-2: #2f3238;
+    --ink:        #1e2024;
+    --muted:      #676a70;
+    --orange:     #ef6a1e;
+    --orange-2:   #ff7d31;
+    --orange-deep:#cf5514;
+    --orange-ink: #9c3f0f;
+    --line:       #d6d4cd;
+    --radius:     13px;
+    --shadow:     0 10px 30px rgba(28, 28, 24, 0.10);
+    --shadow-lg:  0 22px 52px rgba(22, 22, 18, 0.22);
+    --ease:       cubic-bezier(.2,.7,.2,1);
+    --maxw:       1170px;
+  }
+  body {
+    margin: 0;
+    font-family: "Noto Serif Sinhala", Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    background: var(--cement);
+    line-height: 1.7;
+    font-size: 16.5px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, .display {
+    font-family: "Frijole", "Arial Black", system-ui, sans-serif;
+    font-weight: 400;
+    line-height: 1.06;
+    letter-spacing: .004em;
+    margin: 0 0 .4em;
+    text-wrap: balance;
+  }
+  p { margin: 0 0 1em; }
+  a { color: var(--orange-ink); }
+  img { max-width: 100%; display: block; }
+  .wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: clamp(18px, 5vw, 44px); }
+  .grid > *, .reviews > *, .info > *, .feature > *, footer .top > * { min-width: 0; }
+  a, p, li { overflow-wrap: break-word; }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+    font-family: "Noto Serif Sinhala", Georgia, serif; font-weight: 700;
+    letter-spacing: .01em; font-size: 16.5px;
+    text-decoration: none; border-radius: 10px; padding: 13px 24px;
+    border: 2px solid transparent;
+    transition: transform .16s var(--ease), box-shadow .16s var(--ease), background .16s var(--ease), color .16s var(--ease), border-color .16s var(--ease);
+    white-space: nowrap; cursor: pointer; position: relative; overflow: hidden; line-height: 1.1;
+  }
+  .btn svg { flex: 0 0 auto; }
+  .btn-call { background: linear-gradient(160deg, var(--orange-2), var(--orange)); color: #fff; box-shadow: 0 8px 20px rgba(207,85,20,.34); }
+  .btn-call:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(207,85,20,.48); }
+  .btn-call::after { content:""; position:absolute; inset:0; background:linear-gradient(120deg,transparent 32%,rgba(255,255,255,.42) 50%,transparent 68%); transform:translateX(-125%); }
+  .btn-call:hover::after { animation: sheen .8s var(--ease); }
+  @keyframes sheen { from{transform:translateX(-125%)} to{transform:translateX(125%)} }
+  .btn-dark { background: linear-gradient(160deg, var(--charcoal-2), var(--charcoal)); color:#fff; box-shadow:0 8px 20px rgba(28,30,34,.30); }
+  .btn-dark:hover { transform: translateY(-2px); box-shadow:0 12px 26px rgba(28,30,34,.44); }
+  .btn-ghost { background: transparent; color: var(--charcoal); border-color: var(--steel); }
+  .btn-ghost:hover { background: rgba(88,98,109,.10); transform: translateY(-2px); }
+  .btn-light { background: var(--paper); color: var(--orange-ink); box-shadow: var(--shadow); }
+  .btn-light:hover { background:#fff; transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+  .btn-outline-light { background: rgba(255,255,255,.08); color:#fff; border-color: rgba(255,255,255,.6); }
+  .btn-outline-light:hover { background: rgba(255,255,255,.16); border-color:#fff; transform: translateY(-2px); }
+  .btn-lg { padding: 15px 30px; font-size: 18px; }
+
+  /* ---------- Header ---------- */
+  header.site {
+    position: sticky; top: 0; z-index: 60;
+    background: rgba(233,232,228,0.92);
+    backdrop-filter: saturate(150%) blur(10px);
+    -webkit-backdrop-filter: saturate(150%) blur(10px);
+    border-bottom: 1px solid var(--line);
+    transition: box-shadow .25s ease;
+  }
+  header.site.scrolled { box-shadow: 0 10px 30px -18px rgba(28,28,24,.4); }
+  .bar { display: flex; align-items: center; gap: 14px; min-width: 0; padding-block: 11px; }
+  .brand { display: flex; align-items: center; gap: 13px; min-width: 0; text-decoration: none; color: var(--ink); margin-right: auto; }
+  .brand .mark {
+    flex: 0 0 auto; width: 48px; height: 48px; border-radius: 11px;
+    background: linear-gradient(150deg, var(--steel-2), var(--steel-deep));
+    color: #fff; display: grid; place-items: center;
+    font-family: "Frijole", sans-serif; font-size: 22px; line-height: 1;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.12), 0 4px 10px rgba(24,24,20,.30);
+    position: relative;
+  }
+  .brand .mark::after { content:""; position:absolute; left:0; bottom:0; width:100%; height:5px; background: var(--orange); border-radius: 0 0 11px 11px; }
+  .brand .names { min-width: 0; }
+  .brand .name {
+    font-family: "Frijole", sans-serif; font-size: 21px; line-height: 1; letter-spacing: .01em;
+    color: var(--ink); display: block;
+  }
+  .brand .tag { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--steel); font-weight: 700; white-space: nowrap; margin-top: 5px; display: block; }
+  .nav { display: flex; align-items: center; gap: 22px; min-width: 0; }
+  .nav a.link { text-decoration: none; color: var(--steel-deep); font-weight: 700; font-size: 15.5px; letter-spacing: .02em; }
+  .nav a.link:hover { color: var(--orange-ink); }
+  .nav-toggle { display: none; background: transparent; border: 0; color: var(--ink); padding: 6px; cursor: pointer; }
+
+  .mnav { display: none; border-top: 1px solid var(--line); background: var(--cement); }
+  .mnav.open { display: block; }
+  .mnav a { display: block; padding: 14px clamp(18px,5vw,44px); text-decoration: none; color: var(--ink); font-weight: 700; border-bottom: 1px solid var(--line); font-size: 17px; }
+  .mnav a:hover { background: var(--cement-2); color: var(--orange-ink); }
+
+  /* ---------- Hero ---------- */
+  .hero { position: relative; color: #fff; isolation: isolate; overflow: hidden; }
+  .hero .bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+  @media (prefers-reduced-motion: no-preference) { .hero .bg { animation: kb 24s ease-out both; } }
+  @keyframes kb { from { transform: scale(1.09); } to { transform: scale(1.01); } }
+  .hero::after { content:""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(100deg, rgba(20,21,24,.94) 0%, rgba(28,30,34,.82) 44%, rgba(36,38,43,.42) 100%); }
+  .hero-inner {
+    min-height: clamp(552px, 82vh, 780px);
+    display: flex; flex-direction: column; justify-content: center;
+    padding-top: clamp(30px, 5vw, 60px); padding-bottom: clamp(34px, 5vw, 62px);
+    max-width: 790px;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 9px; align-self: flex-start;
+    font-family: "Noto Serif Sinhala", serif; font-size: 12.5px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase;
+    background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.24);
+    padding: 7px 15px; border-radius: 8px; color: #fff; margin-bottom: 22px;
+  }
+  .eyebrow .dot { width: 9px; height: 9px; border-radius: 2px; background: var(--orange); box-shadow: 0 0 0 4px rgba(239,106,30,.28); flex: 0 0 auto; }
+  .hero h1 { font-size: clamp(34px, 5.6vw, 60px); text-shadow: 0 3px 30px rgba(0,0,0,.5); margin-bottom: .3em; max-width: 16ch; line-height: 1.12; }
+  .hero h1 .accent { color: var(--orange-2); }
+  .hero .lede { font-family: "Noto Serif Sinhala", serif; font-size: clamp(16.5px, 2vw, 19.5px); line-height: 1.62; max-width: 600px; color: #ece7de; margin-bottom: 28px; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 28px; }
+  .hero-stats {
+    display: flex; flex-wrap: wrap; gap: 14px 20px; align-items: stretch;
+    background: rgba(16,17,15,.44); border: 1px solid rgba(255,255,255,.16);
+    border-radius: 14px; padding: 15px 22px; backdrop-filter: blur(4px); align-self: flex-start;
+  }
+  .stat { display: flex; align-items: center; gap: 11px; min-width: 0; }
+  .stat + .stat { border-left: 1px solid rgba(255,255,255,.16); padding-left: 20px; }
+  .stat .stars { color: var(--orange-2); letter-spacing: 1px; font-size: 15px; }
+  .stat b { font-family: "Frijole", sans-serif; font-size: 24px; line-height: 1; }
+  .stat span { font-size: 12px; color: #e7e1d5; line-height: 1.26; }
+
+  /* ---------- Trust strip ---------- */
+  .strip { background: var(--charcoal); color: var(--cement); }
+  .strip .wrap { display: flex; flex-wrap: wrap; gap: 10px 34px; justify-content: center; align-items: center; padding-block: 15px; text-align: center; }
+  .strip .item { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14.5px; min-width: 0; letter-spacing: .02em; }
+  .strip .item svg { color: var(--orange); flex: 0 0 auto; }
+
+  /* ---------- Sections ---------- */
+  section { scroll-margin-top: 78px; }
+  .section { padding-block: clamp(56px, 9vw, 104px); border-top: 1px solid var(--line); }
+  .section.alt { background: var(--cement-2); }
+  .sec-head { max-width: 730px; margin-bottom: 46px; }
+  .sec-head.center { margin-inline: auto; text-align: center; }
+  .kicker {
+    font-family: "Noto Serif Sinhala", serif; font-size: 12.5px; font-weight: 700; letter-spacing: .2em;
+    text-transform: uppercase; color: var(--orange-ink); margin-bottom: 14px; display: inline-flex; align-items: center; gap: 10px;
+  }
+  .kicker::before { content:""; width: 26px; height: 3px; background: var(--orange); display: inline-block; border-radius: 2px; }
+  .sec-head.center .kicker::before { display: none; }
+  .sec-head h2 { font-size: clamp(29px, 4.8vw, 50px); line-height: 1.08; }
+  .sec-head p { color: var(--steel-deep); font-size: 17px; margin-bottom: 0; }
+
+  /* ---------- Services ---------- */
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .card {
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; min-width: 0; box-shadow: var(--shadow);
+    display: flex; flex-direction: column; transition: transform .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease);
+  }
+  .card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: #c7c4bb; }
+  .card .ph { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--cement-2); }
+  .card .ph img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s var(--ease); }
+  .card:hover .ph img { transform: scale(1.06); }
+  .card .ph .tag { position: absolute; left: 13px; top: 13px; background: rgba(24,26,28,.82); color: #fff; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 5px 11px; border-radius: 999px; backdrop-filter: blur(4px); }
+  .card .body { padding: 22px 25px 26px; min-width: 0; display: flex; flex-direction: column; gap: 9px; flex: 1; }
+  .card h3 { font-size: 18.5px; margin: 0; display: flex; align-items: center; gap: 12px; line-height: 1.15; }
+  .card h3 .ico { color: #fff; flex: 0 0 auto; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 10px; background: linear-gradient(150deg, var(--steel-2), var(--steel-deep)); box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+  .card p { color: var(--muted); font-size: 15px; margin: 0; }
+
+  /* ---------- Feature / why ---------- */
+  .feature { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 62px); align-items: center; }
+  .feature .col { min-width: 0; }
+  .feature h2 { font-size: clamp(28px, 4.6vw, 46px); line-height: 1.1; }
+  .feature-media { position: relative; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); aspect-ratio: 4 / 5; }
+  .feature-media img { width: 100%; height: 100%; object-fit: cover; }
+  .feature-media::after { content:""; position:absolute; inset:0; box-shadow: inset 0 0 0 1px rgba(30,30,26,.12); border-radius: var(--radius); pointer-events:none; }
+  .feature-badge {
+    position: absolute; left: 18px; bottom: 18px; background: rgba(24,24,20,.94); color: #fff;
+    border-radius: 11px; padding: 12px 17px; box-shadow: var(--shadow); border: 1px solid rgba(255,255,255,.14); z-index: 2;
+  }
+  .feature-badge b { font-family: "Frijole", sans-serif; font-size: 19px; display: block; line-height: 1.05; color: var(--orange-2); }
+  .feature-badge span { font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: #e2d9cc; }
+  .checklist { list-style: none; padding: 0; margin: 24px 0 0; }
+  .checklist li { display: flex; gap: 13px; align-items: flex-start; padding: 13px 0; border-bottom: 1px dashed var(--line); font-size: 15.5px; min-width: 0; }
+  .checklist li:last-child { border-bottom: 0; }
+  .checklist .ck { flex: 0 0 auto; color: #fff; margin-top: 2px; width: 26px; height: 26px; border-radius: 7px; background: linear-gradient(150deg, var(--orange-2), var(--orange-deep)); display: grid; place-items: center; box-shadow: 0 4px 10px rgba(207,85,20,.3); }
+  .checklist b { color: var(--ink); }
+
+  /* ---------- Pull quote ---------- */
+  .pull { background: linear-gradient(150deg, var(--charcoal-2), var(--charcoal)); color: var(--cement); border-top: 1px solid var(--line); }
+  .pull .wrap { padding-block: clamp(54px, 8vw, 88px); text-align: center; }
+  .pull .stars { color: var(--orange-2); letter-spacing: 3px; font-size: 20px; margin-bottom: 18px; }
+  .pull blockquote { margin: 0 auto 20px; max-width: 940px; font-family: "Frijole", sans-serif; font-weight: 400; font-size: clamp(21px, 3.1vw, 36px); line-height: 1.24; color: #fff; letter-spacing: .006em; }
+  .pull .cite { font-size: 14px; letter-spacing: .04em; color: #d9d3c5; font-weight: 700; }
+  .pull .cite b { color: var(--orange-2); }
+
+  /* ---------- Reviews ---------- */
+  .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .review { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 25px 24px; box-shadow: var(--shadow); min-width: 0; display: flex; flex-direction: column; }
+  .review .stars { color: var(--orange); letter-spacing: 2px; font-size: 17px; margin-bottom: 12px; }
+  .review .quote { font-size: 15px; color: var(--ink); margin-bottom: 20px; line-height: 1.62; }
+  .review .who { margin-top: auto; display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .review .who .av { width: 44px; height: 44px; border-radius: 50%; flex: 0 0 auto; background: linear-gradient(150deg, var(--steel-2), var(--steel-deep)); color: #fff; display: grid; place-items: center; font-family: "Frijole", sans-serif; font-size: 16px; }
+  .review .who b { font-size: 15px; }
+  .review .who span { display: block; font-size: 12px; color: var(--muted); letter-spacing: .03em; }
+
+  /* ---------- Info / hours ---------- */
+  .info { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .panel { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 30px 32px; box-shadow: var(--shadow); min-width: 0; }
+  .panel h3 { font-size: 22px; margin-bottom: 18px; }
+  .avail { list-style: none; padding: 0; margin: 0; }
+  .avail li { display: flex; gap: 13px; align-items: flex-start; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; }
+  .avail li:last-child { border-bottom: 0; }
+  .avail svg { flex: 0 0 auto; color: var(--orange-ink); margin-top: 3px; }
+  .avail b { display: block; font-size: 15.5px; color: var(--ink); font-weight: 700; }
+  .avail span { color: var(--muted); font-size: 14.5px; }
+  .hours { list-style: none; padding: 0; margin: 0; }
+  .hours li { display: flex; justify-content: space-between; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .hours li:last-child { border-bottom: 0; }
+  .hours .d { color: var(--steel-deep); font-weight: 700; }
+  .hours .h { color: var(--muted); }
+  .hours li.today { color: var(--orange-ink); }
+  .hours li.today .d, .hours li.today .h { color: var(--orange-ink); font-weight: 700; }
+  .badge-open { display: inline-flex; align-items: center; gap: 8px; background: rgba(239,106,30,.14); color: var(--orange-ink); border: 1px solid rgba(207,85,20,.4); font-weight: 700; font-size: 12.5px; padding: 6px 13px; border-radius: 999px; margin-bottom: 16px; letter-spacing: .03em; text-transform: uppercase; }
+  .badge-open .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); flex: 0 0 auto; }
+  .addr { font-style: normal; font-size: 15.5px; color: var(--ink); margin-bottom: 20px; line-height: 1.55; }
+  .addr .l { color: var(--muted); font-size: 11px; letter-spacing: .13em; text-transform: uppercase; display: block; margin-bottom: 4px; font-weight: 700; }
+  .info-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
+
+  /* ---------- CTA band ---------- */
+  .cta-band { background: linear-gradient(120deg, var(--orange-deep), var(--orange)); color: #fff; text-align: center; border-top: 1px solid var(--line); position: relative; overflow: hidden; }
+  .cta-band::before { content:""; position:absolute; inset:0; opacity:.16; background: radial-gradient(circle at 82% 16%, #fff, transparent 46%); }
+  .cta-band .wrap { position: relative; padding-block: clamp(54px, 8vw, 92px); }
+  .cta-band h2 { font-size: clamp(28px, 5.4vw, 52px); color: #fff; }
+  .cta-band p { font-size: 17px; color: #fff4ec; max-width: 640px; margin-inline: auto; margin-bottom: 24px; }
+  .cta-band .phone { font-family: "Frijole", sans-serif; font-size: clamp(30px, 6vw, 50px); color: #fff; text-decoration: none; display: inline-block; line-height: 1; letter-spacing: .01em; }
+  .cta-band .phone:hover { color: #24262b; }
+  .cta-band .btnrow { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 24px; }
+
+  /* ---------- Footer ---------- */
+  footer.site { background: var(--charcoal); color: #b3ada2; padding-top: 50px; padding-bottom: 30px; }
+  footer.site .top { display: flex; flex-wrap: wrap; gap: 30px; justify-content: space-between; align-items: flex-start; padding-bottom: 28px; border-bottom: 1px solid rgba(255,255,255,.10); }
+  footer .fbrand { display: flex; align-items: center; gap: 13px; min-width: 0; max-width: 340px; }
+  footer .fbrand .mark { width: 48px; height: 48px; border-radius: 11px; flex: 0 0 auto; background: linear-gradient(150deg, var(--orange-2), var(--orange-deep)); color: #fff; display: grid; place-items: center; font-family: "Frijole", sans-serif; font-size: 22px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); }
+  footer .fbrand .name { font-family: "Frijole", sans-serif; font-size: 20px; color: #fff; line-height: 1.05; }
+  footer .fbrand .name span { display: block; font-size: 11px; letter-spacing: .13em; color: #a49d90; text-transform: uppercase; margin-top: 6px; font-weight: 700; font-family: "Noto Serif Sinhala", serif; }
+  footer .fcol { min-width: 0; }
+  footer .fcol h4 { font-family: "Noto Serif Sinhala", serif; font-size: 13px; letter-spacing: .13em; text-transform: uppercase; color: #fff; margin: 0 0 12px; font-weight: 700; }
+  footer .fcol a, footer .fcol p { color: #b3ada2; text-decoration: none; font-size: 14.5px; margin: 0 0 7px; display: block; }
+  footer .fcol a:hover { color: #e6ddcd; }
+  footer .bottom { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; padding-top: 22px; font-size: 12.5px; color: #8d877b; }
+  footer .bottom a { color: #d5cdbd; text-decoration: none; font-weight: 700; }
+  footer .bottom a:hover { color: #fff; }
+
+  /* ---------- Reveal ---------- */
+  .reveal { opacity: 0; transform: translateY(26px) scale(.975); filter: blur(7px); transition: opacity .8s var(--ease), transform .8s var(--ease), filter .8s var(--ease); will-change: opacity, transform, filter; }
+  .reveal.in { opacity: 1; transform: none; filter: none; will-change: auto; }
+  .reveal.d1 { transition-delay: .1s; }
+  .reveal.d2 { transition-delay: .2s; }
+  .reveal.d3 { transition-delay: .3s; }
+  .grid > .reveal:nth-child(2) { transition-delay: .1s; }
+  .grid > .reveal:nth-child(3) { transition-delay: .2s; }
+  .grid > .reveal:nth-child(4) { transition-delay: .3s; }
+  .reviews > .reveal:nth-child(2) { transition-delay: .1s; }
+  .reviews > .reveal:nth-child(3) { transition-delay: .2s; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .reviews { grid-template-columns: 1fr; }
+    .feature { grid-template-columns: 1fr; }
+    .feature .media-col { order: -1; max-width: 460px; }
+    .info { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 780px) {
+    .nav .link { display: none; }
+    .nav-toggle { display: inline-flex; }
+  }
+  @media (max-width: 620px) {
+    .grid { grid-template-columns: 1fr; }
+    .stat + .stat { border-left: 0; padding-left: 0; }
+  }
+  @media (max-width: 560px) {
+    .brand .name { font-size: 18px; }
+    .brand .tag { display: none; }
+    .brand .mark { width: 43px; height: 43px; font-size: 19px; }
+    .hero h1 { font-size: 30px; line-height: 1.16; max-width: 100%; }
+    .hero .eyebrow { letter-spacing: .12em; font-size: 11.5px; }
+    .btn-call .tel-txt { display: none; }
+    .btn-call { padding: 12px 15px; gap: 0; }
+    .btn-call svg { width: 21px; height: 21px; }
+  }
+  @media (max-width: 400px) { .bar { gap: 10px; } }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
+    .card:hover, .btn:hover { transform: none; }
+    .card:hover .ph img { transform: none; }
+    .hero .bg { animation: none; transform: none; }
+    html { scroll-behavior: auto; }
+  }
+  html { scroll-behavior: smooth; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 6px; }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Truline Concrete Co. home">
+      <span class="mark" aria-hidden="true">TC</span>
+      <span class="names">
+        <span class="name">Truline Concrete</span>
+        <span class="tag">Driveway Replacement &middot; Tampa Bay Area</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="link" href="#services">Services</a>
+      <a class="link" href="#why">Why Truline</a>
+      <a class="link" href="#reviews">Reviews</a>
+      <a class="link" href="#visit">Contact</a>
+      <a class="btn btn-call" href="tel:+17275550134" aria-label="Call Truline Concrete at (727) 555-0134">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.58 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.58 3.6 1 1 0 01-.24 1z" fill="currentColor"/></svg>
+        <span class="tel-txt">(727) 555-0134</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mnav">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Mobile">
+    <a href="#services">Services</a>
+    <a href="#why">Why Truline</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#visit">Contact &amp; Service Area</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Introduction">
+    <img class="bg" src="assets/hero.jpg" alt="A modern home with a wide, freshly finished concrete driveway">
+    <div class="wrap hero-inner">
+      <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Concrete Driveway Specialists &middot; Tampa Bay Area</span>
+      <h1>Solid Driveways, <span class="accent">Poured To Last.</span></h1>
+      <p class="lede">Truline Concrete Co. is a Tampa Bay Area crew that replaces failing driveways the right way &mdash; demo the old slab, pour a new one sloped to drain and built to resist cracking, then leave the job spotless.</p>
+      <div class="hero-cta">
+        <a class="btn btn-call btn-lg" href="tel:+17275550134">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.58 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.58 3.6 1 1 0 01-.24 1z" fill="currentColor"/></svg>
+          Call (727) 555-0134
+        </a>
+        <a class="btn btn-outline-light btn-lg" href="#services">See What We Pour</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span><b>5&#9733;</b> rated<br>by homeowners</span>
+        </div>
+        <div class="stat"><b>Local</b><span>crew, local<br>homeowners</span></div>
+        <div class="stat"><b>Free</b><span>estimates,<br>fair pricing</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip">
+    <div class="wrap">
+      <span class="item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l2.5 5 5.5.8-4 3.9.9 5.5L12 20.5 7.1 22l.9-5.5-4-3.9L9.5 7z" fill="currentColor"/></svg> 5&#9733; rated by local homeowners</span>
+      <span class="item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 20h18M6 20l2-14h8l2 14M9 6v14M15 6v14" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg> Driveway replacement specialists</span>
+      <span class="item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 5.2 8 12 8 12s8-6.8 8-12c0-4.4-3.6-8-8-8z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.5" fill="currentColor"/></svg> Serving the Tampa Bay Area</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">What We Pour</span>
+        <h2>Concrete That Holds Up &amp; Looks Right</h2>
+        <p>From replacing the driveway you pull into every day to a fresh patio out back, Truline gets the grade, the pour and the finish right the first time &mdash; and cleans up like we were never there.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal">
+          <div class="ph"><span class="tag">Our specialty</span><img src="assets/svc-replace.jpg" alt="Fresh wet concrete being spread and screeded over a prepared driveway base" loading="lazy"></div>
+          <div class="body">
+            <h3><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 20h18M6 20l2-14h8l2 14M9 6v14M15 6v14" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>Driveway Replacement &amp; Removal</h3>
+            <p>Cracked, sunken or crumbling? We demo the old slab and pour you a brand-new driveway &mdash; properly sloped for drainage and correctly installed to resist future cracking.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="ph"><img src="assets/svc-driveways.jpg" alt="A wide, freshly finished light-grey concrete driveway and walkway at a modern home" loading="lazy"></div>
+          <div class="body">
+            <h3><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 19h16M4 19V9l8-5 8 5v10M9 19v-6h6v6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></span>New Concrete Driveways</h3>
+            <p>New driveways, aprons and extensions poured to grade with clean, straight edges and a finish that lifts the curb appeal of the whole front of your home.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="ph"><img src="assets/svc-patios.jpg" alt="A finished concrete patio behind a home with a pergola and outdoor seating" loading="lazy"></div>
+          <div class="body">
+            <h3><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 17h18M5 17v-4h14v4M8 13V9a4 4 0 018 0v4" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></span>Patios, Walkways &amp; Slabs</h3>
+            <p>Backyard patios, walkways, and shed or equipment slabs &mdash; sized to your space, pitched to meet your driveway, and built to hold up through Florida summers.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="ph"><img src="assets/svc-resurface.jpg" alt="A concrete worker hand-finishing and smoothing a cement surface with a trowel" loading="lazy"></div>
+          <div class="body">
+            <h3><span class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 14l10-10 4 4L8 18l-5 1z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6l4 4" stroke="currentColor" stroke-width="2"/></svg></span>Widen, Resurface &amp; Repair</h3>
+            <p>Widen a too-narrow driveway, resurface a tired one, or repair a failing section &mdash; a fair, honest fix when that&rsquo;s all the job really needs, done by hand.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY / FEATURE -->
+  <section class="section alt" id="why">
+    <div class="wrap">
+      <div class="feature">
+        <div class="col reveal">
+          <span class="kicker">Why Homeowners Call Truline</span>
+          <h2>The Bay Area&rsquo;s Driveway Crew &mdash; Poured Right The First Time.</h2>
+          <p>A driveway is a one-shot pour: get the grade, the slope and the finish right, or you live with it for years. Around the bay, homeowners keep hiring Truline Concrete because it is an experienced, communicative crew that prices fairly and treats your property like their own.</p>
+          <ul class="checklist">
+            <li><span class="ck" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span><b>Replacement done right</b> &mdash; driveways properly sloped for drainage and correctly installed to resist cracking, at a fair price.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span><b>A team you&rsquo;ll remember</b> &mdash; from the first phone call to the foreman and crew on site, professional start to finish.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span><b>Permits handled</b> &mdash; knowledgeable with the local building department, so your project is done by the book and kept moving.</span></li>
+            <li><span class="ck" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L20 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span> <span><b>Professional &amp; clean</b> &mdash; quiet, tidy crews who leave everything clean, with work that has neighbors stopping to ask who did it.</span></li>
+          </ul>
+          <div class="hero-cta" style="margin-top:28px;margin-bottom:0;">
+            <a class="btn btn-call" href="tel:+17275550134">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.58 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.58 3.6 1 1 0 01-.24 1z" fill="currentColor"/></svg>
+              Get a Free Estimate
+            </a>
+          </div>
+        </div>
+        <div class="col media-col reveal d1">
+          <div class="feature-media">
+            <img src="assets/feature.jpg" alt="A Truline Concrete worker screeding and finishing a freshly poured concrete slab" loading="lazy">
+            <div class="feature-badge"><b>Every pour</b><span>Finished &amp; cleaned up by hand</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PULL QUOTE -->
+  <section class="pull" aria-label="Featured review">
+    <div class="wrap">
+      <div class="stars reveal" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+      <blockquote class="reveal">Don&rsquo;t waste your time and money with other companies. You won&rsquo;t find any better than Truline Concrete Co.</blockquote>
+      <div class="cite reveal"><b>Wesley B.</b> &middot; Homeowner Review</div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="kicker">5&#9733; Rated &middot; Homeowner Reviews</span>
+        <h2>What Local Homeowners Say</h2>
+        <p>What homeowners across the Tampa Bay Area say after the crew rolls out.</p>
+      </div>
+
+      <div class="reviews">
+        <figure class="review reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="quote">I highly recommend Truline Concrete when it&rsquo;s time to replace your home driveway. From the very first phone call, I knew this was the company I wanted to work with. I&rsquo;d especially commend the crew for the outstanding work on the demolition and replacement of our driveway &mdash; start to finish, exactly as promised.</blockquote>
+          <figcaption class="who">
+            <span class="av" aria-hidden="true">A</span>
+            <span><b>Adrian M.</b><span>Homeowner Review</span></span>
+          </figcaption>
+        </figure>
+
+        <figure class="review reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="quote">I would absolutely give them more stars if possible! The whole team was fantastic. Exceptional communication, craftsmanship and attention to detail from start to finish. The site foreman made sure the job was completed to the highest standard. Professional, reliable, with exceptional results.</blockquote>
+          <figcaption class="who">
+            <span class="av" aria-hidden="true">W</span>
+            <span><b>Wesley B.</b><span>Homeowner Review</span></span>
+          </figcaption>
+        </figure>
+
+        <figure class="review reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="quote">The owner was an amazing partner through the whole project. He kept me updated the entire process and was very knowledgeable about dealing with the local building department. I got my driveway done and a new patio in the backyard &mdash; professional and quiet, and they left everything clean.</blockquote>
+          <figcaption class="who">
+            <span class="av" aria-hidden="true">C</span>
+            <span><b>Corinne D.</b><span>Homeowner Review</span></span>
+          </figcaption>
+        </figure>
+
+        <figure class="review reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="quote">Our large driveway was cracked and in poor condition. Truline replaced it with a great looking driveway that is properly sloped for better drainage and correctly installed to avoid cracking. Great work at a fair price, and scheduled very quickly. I highly recommend Truline.</blockquote>
+          <figcaption class="who">
+            <span class="av" aria-hidden="true">T</span>
+            <span><b>Trevor H.</b><span>Homeowner Review</span></span>
+          </figcaption>
+        </figure>
+
+        <figure class="review reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="quote">We had been seeing driveways Truline had put in all around the neighborhood. We finally called them out and couldn&rsquo;t be happier with how ours turned out. Highly recommend!</blockquote>
+          <figcaption class="who">
+            <span class="av" aria-hidden="true">C</span>
+            <span><b>Cheri N.</b><span>Homeowner Review</span></span>
+          </figcaption>
+        </figure>
+
+        <figure class="review reveal">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="quote">The whole Truline team is focused on providing quality work and they are very experienced in replacing concrete driveways. We are very pleased and would highly recommend them when your home driveway needs to be replaced.</blockquote>
+          <figcaption class="who">
+            <span class="av" aria-hidden="true">A</span>
+            <span><b>Angela F.</b><span>Homeowner Review</span></span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / SERVICE AREA -->
+  <section class="section alt" id="visit">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Call To Schedule</span>
+        <h2>Free Estimates &amp; Service Area</h2>
+        <p>Serving homeowners across the greater Tampa Bay Area. Give Truline a call &mdash; they&rsquo;ll come take a look and talk through the pour.</p>
+      </div>
+
+      <div class="info">
+        <div class="panel reveal">
+          <h3>How It Works</h3>
+          <ul class="avail">
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><b>Free on-site estimate</b><span>We come out, look at the driveway or slab, and give you a fair, no-pressure quote.</span></span></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M6 2h9l5 5v15H6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 2v6h6M9 13l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Permits handled</b><span>Knowledgeable with the local building department, we take care of the paperwork so your project stays on track.</span></span></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 20h18M6 20l2-14h8l2 14" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><b>Demo, pour &amp; finish</b><span>Out with the old, in with the new &mdash; sloped to drain, finished by hand, and scheduled quickly.</span></span></li>
+            <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Spotless cleanup</b><span>Quiet, tidy crews who leave your property clean when the pour is done.</span></span></li>
+          </ul>
+        </div>
+
+        <div class="panel reveal d1">
+          <h3>Hours &amp; Contact</h3>
+          <span class="badge-open"><span class="dot" aria-hidden="true"></span> Free Estimates &middot; Fair Pricing</span>
+          <address class="addr">
+            <span class="l">Service Area</span>
+            Serving the greater<br>Tampa Bay Area
+          </address>
+          <ul class="hours" aria-label="Business hours">
+            <li data-day="1"><span class="d">Monday</span><span class="h">8:00 AM &ndash; 5:00 PM</span></li>
+            <li data-day="2"><span class="d">Tuesday</span><span class="h">8:00 AM &ndash; 5:00 PM</span></li>
+            <li data-day="3"><span class="d">Wednesday</span><span class="h">8:00 AM &ndash; 5:00 PM</span></li>
+            <li data-day="4"><span class="d">Thursday</span><span class="h">8:00 AM &ndash; 5:00 PM</span></li>
+            <li data-day="5"><span class="d">Friday</span><span class="h">8:00 AM &ndash; 5:00 PM</span></li>
+            <li data-day="6"><span class="d">Saturday</span><span class="h">By appointment</span></li>
+            <li data-day="0"><span class="d">Sunday</span><span class="h">Closed</span></li>
+          </ul>
+          <div class="info-cta" style="margin-top:20px;">
+            <a class="btn btn-call" href="tel:+17275550134">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2a1 1 0 011-.24 11.4 11.4 0 003.6.58 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.58 3.6 1 1 0 01-.24 1z" fill="currentColor"/></svg>
+              Call (727) 555-0134
+            </a>
+            <a class="btn btn-ghost" href="sms:+17275550134">Text Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section class="cta-band" aria-label="Call to action">
+    <div class="wrap">
+      <h2>Ready To Replace That Driveway?</h2>
+      <p>A cracked driveway that needs to go, a new patio out back, or a slab for the shed &mdash; call Truline Concrete for honest advice and a fair quote.</p>
+      <a class="phone" href="tel:+17275550134">(727) 555-0134</a>
+      <div class="btnrow">
+        <a class="btn btn-light btn-lg" href="tel:+17275550134">Call Truline Concrete</a>
+        <a class="btn btn-outline-light btn-lg" href="sms:+17275550134">Send a Text</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="top">
+      <div class="fbrand">
+        <span class="mark" aria-hidden="true">TC</span>
+        <span class="name">Truline Concrete Co.<span>Concrete Driveways &middot; Tampa Bay Area</span></span>
+      </div>
+      <div class="fcol">
+        <h4>Services</h4>
+        <p>Driveway Replacement &amp; Removal</p>
+        <p>New Concrete Driveways</p>
+        <p>Patios, Walkways &amp; Slabs</p>
+        <p>Widen, Resurface &amp; Repair</p>
+      </div>
+      <div class="fcol">
+        <h4>Service Area</h4>
+        <p>Serving the greater<br>Tampa Bay Area</p>
+        <p>Free on-site estimates</p>
+      </div>
+      <div class="fcol">
+        <h4>Contact</h4>
+        <a href="tel:+17275550134">(727) 555-0134</a>
+        <p>Mon&ndash;Fri: 8 AM &ndash; 5 PM</p>
+        <p>Free estimates</p>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>&copy; <span id="year">2026</span> Truline Concrete Co. &middot; Tampa Bay Area &middot; 5&#9733; rated by local homeowners</span>
+      <span>Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+
+    var header = document.querySelector('header.site');
+    if (header) {
+      var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
+
+    var tog = document.querySelector('.nav-toggle');
+    var mnav = document.getElementById('mnav');
+    if (tog && mnav) {
+      tog.addEventListener('click', function () {
+        var open = mnav.classList.toggle('open');
+        tog.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      mnav.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () { mnav.classList.remove('open'); tog.setAttribute('aria-expanded', 'false'); });
+      });
+    }
+
+    // Highlight today's hours row
+    try {
+      var today = new Date().getDay();
+      var row = document.querySelector('.hours li[data-day="' + today + '"]');
+      if (row) row.classList.add('today');
+    } catch (e) {}
+
+    var els = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      els.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0, rootMargin: '0px 0px 12% 0px' });
+    els.forEach(function (el) { io.observe(el); });
+
+    var sweepTimer = null;
+    window.addEventListener('scroll', function () {
+      if (sweepTimer) return;
+      sweepTimer = setTimeout(function () {
+        sweepTimer = null;
+        var vh = window.innerHeight;
+        document.querySelectorAll('.reveal:not(.in)').forEach(function (el) {
+          if (el.getBoundingClientRect().top < vh) { el.classList.add('in'); io.unobserve(el); }
+        });
+      }, 90);
+    }, { passive: true });
+  })();
+</script>
+
+</body>
+</html>
